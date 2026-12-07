@@ -98,7 +98,8 @@ var email by remember {mutableStateOf("")}
             //Login sem base de dados(teste)
             if(emailError == "" && passwordError == ""){
 
-                if (email == "a2000@alunos.sefo.pt" && password == "12345"){
+                val contaTeste = email == "a2000@alunos.sefo.pt" || email.equals("Daniel@sefo.pt", ignoreCase = true)
+                if (contaTeste && password == "12345"){
                     loginMessage = ""
                     onLogin(email)
                 } else {
