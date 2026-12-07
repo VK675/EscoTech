@@ -63,5 +63,5 @@ fun ProfessorScreen(email: String, onSair: () -> Unit, modifier: Modifier = Modi
 @Preview(showBackground = true)
 @Composable
 fun ProfessorScreenPreview() {
-    ProfessorScreen(email = "p1000@professores.sefo.pt", onSair = {})
+    ProfessorScreen(email = "Daniel@sefo.pt", onSair = {})
 }

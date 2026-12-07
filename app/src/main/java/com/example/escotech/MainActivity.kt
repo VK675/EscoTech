@@ -32,7 +32,7 @@ class MainActivity : ComponentActivity() {
                             modifier = Modifier.padding(innerPadding),
                             onLogin = { alunoEmail = it }
                         )
-                    } else if (email.endsWith("@professores.sefo.pt")) {
+                    } else if (email.endsWith("@sefo.pt", ignoreCase = true)) {
                         ProfessorScreen(
                             email = email,
                             onSair = { alunoEmail = null },
